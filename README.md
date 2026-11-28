@@ -8,6 +8,10 @@ This dashboard turns a CSV dataset into an interactive business performance view
 
 The project demonstrates a practical Python data workflow: load and prepare tabular data with pandas, calculate grouped metrics, and present the results in an interactive Streamlit app with Plotly charts. The included dataset is read locally; no external API or database is required.
 
+## Project demo
+
+Watch the 22-second dashboard walkthrough: [Play the Superstore Sales Dashboard demo](media/superstore-sales-dashboard-demo.mp4).
+
 ## Dashboard screenshots
 
 ### Sales and profit KPIs
@@ -123,3 +127,4 @@ superstore-sales-dashboard/
 ## Author
 
 Created as a hands-on project in Python data analysis and Streamlit dashboard development.
+
